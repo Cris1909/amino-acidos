@@ -1,0 +1,162 @@
+[
+  {
+    "1_letter_code": "H",
+    "3_letter_code": "His",
+    "name_english": "Histidine",
+    "name_spanish": "Histidina",
+    "category": "Basic",
+    "image": "/images/his.png"
+  },
+  {
+    "1_letter_code": "R",
+    "3_letter_code": "Arg",
+    "name_english": "Arginine",
+    "name_spanish": "Arginina",
+    "category": "Basic",
+    "image": "/images/arg.png"
+  },
+  {
+    "1_letter_code": "K",
+    "3_letter_code": "Lys",
+    "name_english": "Lysine",
+    "name_spanish": "Lisina",
+    "category": "Basic",
+    "image": "/images/lys.png"
+  },
+  {
+    "1_letter_code": "F",
+    "3_letter_code": "Phe",
+    "name_english": "Phenylalanine",
+    "name_spanish": "Fenilalanina",
+    "category": "Non-polar (hydrophobic)",
+    "image": "/images/phe.png"
+  },
+  {
+    "1_letter_code": "A",
+    "3_letter_code": "Ala",
+    "name_english": "Alanine",
+    "name_spanish": "Alanina",
+    "category": "Non-polar (hydrophobic)",
+    "image": "/images/ala.png"
+  },
+  {
+    "1_letter_code": "L",
+    "3_letter_code": "Leu",
+    "name_english": "Leucine",
+    "name_spanish": "Leucina",
+    "category": "Non-polar (hydrophobic)",
+    "image": "/images/leu.png"
+  },
+  {
+    "1_letter_code": "M",
+    "3_letter_code": "Met",
+    "name_english": "Methionine",
+    "name_spanish": "Metionina",
+    "category": "Non-polar (hydrophobic)",
+    "image": "/images/met.png"
+  },
+  {
+    "1_letter_code": "I",
+    "3_letter_code": "Ile",
+    "name_english": "Isoleucine",
+    "name_spanish": "Isoleucina",
+    "category": "Non-polar (hydrophobic)",
+    "image": "/images/ile.png"
+  },
+  {
+    "1_letter_code": "W",
+    "3_letter_code": "Trp",
+    "name_english": "Tryptophan",
+    "name_spanish": "Triptófano",
+    "category": "Non-polar (hydrophobic)",
+    "image": "/images/trp.png"
+  },
+  {
+    "1_letter_code": "P",
+    "3_letter_code": "Pro",
+    "name_english": "Proline",
+    "name_spanish": "Prolina",
+    "category": "Non-polar (hydrophobic)",
+    "image": "/images/pro.png"
+  },
+  {
+    "1_letter_code": "V",
+    "3_letter_code": "Val",
+    "name_english": "Valine",
+    "name_spanish": "Valina",
+    "category": "Non-polar (hydrophobic)",
+    "image": "/images/val.png"  
+  },
+  {
+    "1_letter_code": "C",
+    "3_letter_code": "Cys",
+    "name_english": "Cysteine",
+    "name_spanish": "Cisteína",
+    "category": "Polar, uncharged",
+    "image": "/images/cys.png"
+  },
+  {
+    "1_letter_code": "G",
+    "3_letter_code": "Gly",
+    "name_english": "Glycine",
+    "name_spanish": "Glicina",
+    "category": "Polar, uncharged",
+    "image": "/images/gly.png"
+  },
+  {
+    "1_letter_code": "Q",
+    "3_letter_code": "Gln",
+    "name_english": "Glutamine",
+    "name_spanish": "Glutamina",
+    "category": "Polar, uncharged",
+    "image": "/images/gln.png"
+  },
+  {
+    "1_letter_code": "N",
+    "3_letter_code": "Asn",
+    "name_english": "Asparagine",
+    "name_spanish": "Asparagina",
+    "category": "Polar, uncharged",
+    "image": "/images/asn.png"
+  },
+  {
+    "1_letter_code": "S",
+    "3_letter_code": "Ser",
+    "name_english": "Serine",
+    "name_spanish": "Serina",
+    "category": "Polar, uncharged",
+    "image": "/images/ser.png"
+  },
+  {
+    "1_letter_code": "Y",
+    "3_letter_code": "Tyr",
+    "name_english": "Tyrosine",
+    "name_spanish": "Tirosina",
+    "category": "Polar, uncharged",
+    "image": "/images/tyr.png"
+  },
+  {
+    "1_letter_code": "T",
+    "3_letter_code": "Thr",
+    "name_english": "Threonine",
+    "name_spanish": "Treonina",
+    "category": "Polar, uncharged",
+    "image": "/images/thr.png"
+  },
+  {
+    "1_letter_code": "D",
+    "3_letter_code": "Asp",
+    "name_english": "Aspartic Acid",
+    "name_spanish": "Ácido aspártico",
+    "category": "Acidic",
+    "image": "/images/asp.png"
+  },
+  {
+    "1_letter_code": "E",
+    "3_letter_code": "Glu",
+    "name_english": "Glutamic Acid",
+    "name_spanish": "Ácido glutámico",
+    "category": "Acidic",
+    "image": "/images/glu.png"
+  }
+]
