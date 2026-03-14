@@ -311,6 +311,39 @@ export default function Home() {
                 ))}
               </div>
             </div>
+
+            {/* Footer */}
+            <div
+              style={{
+                marginTop: 32,
+                paddingTop: 24,
+                borderTop: "1px solid var(--border-color)",
+                textAlign: "center",
+              }}
+            >
+              <p style={{ fontSize: 12, color: "var(--text-muted)", marginBottom: 8 }}>
+                Hecho con amor para July 🩵💜
+              </p>
+              <div style={{ display: "flex", gap: 12, justifyContent: "center", marginTop: 12 }}>
+                <a
+                  href="https://github.com/Cris1909/amino-acid"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: "var(--text-secondary)", fontSize: 13 }}
+                >
+                  Repositorio
+                </a>
+                <span style={{ color: "var(--text-muted)" }}>•</span>
+                <a
+                  href="https://github.com/Cris1909"
+                  target="_blnak"
+                  rel="noopener noreferrer"
+                  style={{ color: "var(--text-secondary)", fontSize: 13 }}
+                >
+                  Cris1909
+                </a>
+              </div>
+            </div>
           </div>
         )}
 
